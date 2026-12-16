@@ -1,5 +1,5 @@
 
-print("===== SIMPLE PYTHON CALCULATOR =====")
+print("===== MY IMPROVED PYTHON CALCULATOR =====")
 
 print("1. Addition")
 print("2. Subtraction")
