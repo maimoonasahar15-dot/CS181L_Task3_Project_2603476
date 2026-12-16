@@ -21,6 +21,11 @@ It performs basic mathematical calculations.
 ## Language Used
 Python
 
+## Remote Update
+
+This update was made directly on GitHub.
+It demonstrates remote editing and synchronization.
+
 ## How to Run
 1. Open the project folder.
 2. Open the terminal.
