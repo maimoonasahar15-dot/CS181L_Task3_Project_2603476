@@ -8,27 +8,28 @@ print("4. Division")
 
 choice = input("Choose an operation (1-4): ")
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
-
-if choice == "1":
-    result = num1 + num2
-    print("Result:", result)
-
-elif choice == "2":
-    result = num1 - num2
-    print("Result:", result)
-
-elif choice == "3":
-    result = num1 * num2
-    print("Result:", result)
-
-elif choice == "4":
-    if num2 != 0:
-        result = num1 / num2
-        print("Result:", result)
-    else:
-        print("Error: Cannot divide by zero.")
+if choice not in ["1", "2", "3", "4"]:
+    print("Invalid choice. Please select 1-4.")
 
 else:
-    print("Invalid choice. Please select 1-4.")
+    try:
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+        if choice == "1":
+            print("Result:", num1 + num2)
+
+        elif choice == "2":
+            print("Result:", num1 - num2)
+
+        elif choice == "3":
+            print("Result:", num1 * num2)
+
+        elif choice == "4":
+            if num2 != 0:
+                print("Result:", num1 / num2)
+            else:
+                print("Cannot divide by zero.")
+
+    except ValueError:
+        print("Please enter valid numbers.")
